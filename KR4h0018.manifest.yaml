@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR4h0018/v1
+canonical_location: https://kanripo.org/bkk/KR4h0018/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 竇氏聯珠集
+  date: '2015-09-12 01:31:34.646159'
+  source:
+    repository: kanripo
+    path: KR4h0018
+  base_edition: SBCK
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: SBCK
+  label: 【四部叢刊】
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 1, filename: KR4h0018_001.yaml, hash: 'sha256:e460fbfc4233428bfe3402febe014697a4272637e5e84c30258bb8c7945386b3'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4h0018_001.markers.yaml, hash: 'sha256:b60c69123f10c87f1c38e1fa1d48388b08b136cea505b4f53a7707bf4e1c4cf5'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR4h0018_SBCK_001-1a
+    span:
+    - body
+    - 0
+    - 10551
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:3f05f320941cb2d4dce0e92cb1ec112850096463757b9cd995d4c5fafaf7bfda
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
